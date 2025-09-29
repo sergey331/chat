@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background: linear-gradient(180deg, #3e2627, #13151f);
+    background-attachment: fixed;
+    font-size: 13px;
+    font-family: 'DM Sans', sans-serif;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+/* Width of the scrollbar */
+::-webkit-scrollbar {
+    width: 3px;
+}
+
+/* Track (background of scrollbar) */
+::-webkit-scrollbar-track {
+    background: rgba(65,65,65,0.75);
+    border-radius: 10px;
+}
+
+/* Handle (scroll thumb) */
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
